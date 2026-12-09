@@ -1010,7 +1010,8 @@ MonoBehaviour:
     m_Position: {x: 0, y: 0, z: 0}
     m_Size: {x: 3, y: 3, z: 1}
   prevPOS: {x: 0, y: 0, z: 0}
-  Description: 
+  Description: All idiots are smart in some sense of the word, except Maribro. He
+    is just a stupid dumb dumb. Nothing behind those eyes.
   NameOfObject: Maribro
   ImageOfObject: {fileID: 21300000, guid: fabbd2e13804e2044a079e695374bc8c, type: 3}
 --- !u!82 &7236298033928147509

@@ -101,8 +101,8 @@ MonoBehaviour:
   m_BoneTransforms:
   - {fileID: 6980670422617923346}
   m_Bounds:
-    m_Center: {x: 0.45522714, y: -0.27687496, z: 0}
-    m_Extent: {x: 0.17068672, y: 0.09939504, z: 0}
+    m_Center: {x: 0.55915153, y: -1.1983109, z: 0}
+    m_Extent: {x: 0.17068675, y: 0.09939504, z: 0}
   m_UseBatching: 1
   m_AlwaysUpdate: 1
   m_AutoRebind: 0
@@ -187,7 +187,7 @@ MonoBehaviour:
   TimeInGame: 0
   playWhere: 
   animator: {fileID: 0}
-  samples: 0
+  samples: 60
   sleep: 0
   AS: {fileID: 166992305028294826}
   Ac: []
@@ -598,8 +598,8 @@ MonoBehaviour:
   m_BoneTransforms:
   - {fileID: 4000905687821515544}
   m_Bounds:
-    m_Center: {x: -0.87288463, y: -0.32500452, z: 0}
-    m_Extent: {x: 0.16641867, y: 0.12004806, z: 0}
+    m_Center: {x: -0.76896024, y: -1.2464406, z: 0}
+    m_Extent: {x: 0.16641864, y: 0.120048046, z: 0}
   m_UseBatching: 1
   m_AlwaysUpdate: 1
   m_AutoRebind: 0
@@ -772,8 +772,8 @@ MonoBehaviour:
   - {fileID: 4799721556870515191}
   - {fileID: 6371588127749186141}
   m_Bounds:
-    m_Center: {x: -0.018619776, y: -0.022779882, z: 0}
-    m_Extent: {x: 0.40862018, y: 0.4422199, z: 0}
+    m_Center: {x: 0.08530456, y: -0.94421595, z: 0}
+    m_Extent: {x: 0.40862015, y: 0.4422199, z: 0}
   m_UseBatching: 1
   m_AlwaysUpdate: 1
   m_AutoRebind: 0
@@ -879,8 +879,8 @@ MonoBehaviour:
   - {fileID: 3188575679137628119}
   - {fileID: 7763636592066429632}
   m_Bounds:
-    m_Center: {x: -1.5323614, y: -0.584315, z: 0}
-    m_Extent: {x: 0.42999995, y: 0.12988508, z: 0}
+    m_Center: {x: -1.4284371, y: -1.5057508, z: 0}
+    m_Extent: {x: 0.42999986, y: 0.12988508, z: 0}
   m_UseBatching: 1
   m_AlwaysUpdate: 1
   m_AutoRebind: 0
@@ -1042,7 +1042,7 @@ MonoBehaviour:
   - {fileID: 1706492076495641512}
   - {fileID: 1272747810023582682}
   m_Bounds:
-    m_Center: {x: -0.0050001144, y: -0.026915133, z: 0}
+    m_Center: {x: 0.09892428, y: -0.94835114, z: 0}
     m_Extent: {x: 1.1499999, y: 0.812425, z: 0}
   m_UseBatching: 1
   m_AlwaysUpdate: 1
@@ -1468,8 +1468,8 @@ MonoBehaviour:
   - {fileID: 5431152830998497203}
   - {fileID: 8516640000128435155}
   m_Bounds:
-    m_Center: {x: -0.009879947, y: 0.008525252, z: 0}
-    m_Extent: {x: 0.59613997, y: 1.1585252, z: 0}
+    m_Center: {x: 0.09404439, y: -0.9129108, z: 0}
+    m_Extent: {x: 0.59613997, y: 1.1585251, z: 0}
   m_UseBatching: 1
   m_AlwaysUpdate: 1
   m_AutoRebind: 0
@@ -1611,9 +1611,8 @@ MonoBehaviour:
   - {fileID: 8173906804407327593}
   - {fileID: 3928467993802880989}
   - {fileID: 1778007944768785232}
-  - {fileID: 7281317723290593690}
   m_Bounds:
-    m_Center: {x: -0.067355186, y: 0.05607286, z: 0}
+    m_Center: {x: 0.036569208, y: -0.8653632, z: 0}
     m_Extent: {x: 0.34999993, y: 0.22462505, z: 0}
   m_UseBatching: 1
   m_AlwaysUpdate: 1
@@ -1788,7 +1787,7 @@ MonoBehaviour:
   - {fileID: 7687236944484391246}
   - {fileID: 8920298758638672674}
   m_Bounds:
-    m_Center: {x: -1.493813, y: -0.21502423, z: 0}
+    m_Center: {x: -1.3898888, y: -1.1364602, z: 0}
     m_Extent: {x: 0.38357472, y: 0.88644016, z: 0}
   m_UseBatching: 1
   m_AlwaysUpdate: 1
@@ -2265,8 +2264,8 @@ MonoBehaviour:
   m_BoneTransforms:
   - {fileID: 6980670422617923346}
   m_Bounds:
-    m_Center: {x: 0.45399195, y: -0.2769508, z: 0}
-    m_Extent: {x: 0.14870417, y: 0.09663078, z: 0}
+    m_Center: {x: 0.55791634, y: -1.1983867, z: 0}
+    m_Extent: {x: 0.14870417, y: 0.09663075, z: 0}
   m_UseBatching: 1
   m_AlwaysUpdate: 1
   m_AutoRebind: 0
@@ -2469,8 +2468,8 @@ MonoBehaviour:
   m_BoneTransforms:
   - {fileID: 6980670422617923346}
   m_Bounds:
-    m_Center: {x: 0.4534024, y: -0.27599123, z: 0}
-    m_Extent: {x: 0.104573905, y: 0.10483065, z: 0}
+    m_Center: {x: 0.5573268, y: -1.1974272, z: 0}
+    m_Extent: {x: 0.104573905, y: 0.10483062, z: 0}
   m_UseBatching: 1
   m_AlwaysUpdate: 1
   m_AutoRebind: 0
@@ -2895,7 +2894,7 @@ MonoBehaviour:
   m_BoneTransforms:
   - {fileID: 9142120277222282663}
   m_Bounds:
-    m_Center: {x: -1.5343615, y: -0.58420086, z: 0}
+    m_Center: {x: -1.4304372, y: -1.5056369, z: 0}
     m_Extent: {x: 0.21800005, y: 0.059999943, z: 0}
   m_UseBatching: 1
   m_AlwaysUpdate: 1
@@ -3261,8 +3260,8 @@ MonoBehaviour:
   m_BoneTransforms:
   - {fileID: 4000905687821515544}
   m_Bounds:
-    m_Center: {x: -0.86081475, y: -0.31064838, z: 0}
-    m_Extent: {x: 0.16961282, y: 0.114277616, z: 0}
+    m_Center: {x: -0.7568904, y: -1.2320845, z: 0}
+    m_Extent: {x: 0.1696128, y: 0.11427766, z: 0}
   m_UseBatching: 1
   m_AlwaysUpdate: 1
   m_AutoRebind: 0
@@ -3399,8 +3398,8 @@ MonoBehaviour:
   - {fileID: 7916558481800965338}
   - {fileID: 924952908218887652}
   m_Bounds:
-    m_Center: {x: -1.5323615, y: -0.5823323, z: 0}
-    m_Extent: {x: 0.3399999, y: 0.173135, z: 0}
+    m_Center: {x: -1.428437, y: -1.5037684, z: 0}
+    m_Extent: {x: 0.33999985, y: 0.17313498, z: 0}
   m_UseBatching: 1
   m_AlwaysUpdate: 1
   m_AutoRebind: 0
@@ -3797,8 +3796,8 @@ MonoBehaviour:
   - {fileID: 8513959424178329200}
   - {fileID: 8730058084071232321}
   m_Bounds:
-    m_Center: {x: 1.0847797, y: -0.24817991, z: 0}
-    m_Extent: {x: 0.3450899, y: 0.78999996, z: 0}
+    m_Center: {x: 1.188704, y: -1.1696157, z: 0}
+    m_Extent: {x: 0.34508985, y: 0.7900001, z: 0}
   m_UseBatching: 1
   m_AlwaysUpdate: 1
   m_AutoRebind: 0
@@ -4072,8 +4071,8 @@ MonoBehaviour:
   - {fileID: 7356645677690339726}
   - {fileID: 5447545047618584459}
   m_Bounds:
-    m_Center: {x: -1.5323613, y: -0.58375835, z: 0}
-    m_Extent: {x: 0.2749998, y: 0.12878917, z: 0}
+    m_Center: {x: -1.428437, y: -1.5051944, z: 0}
+    m_Extent: {x: 0.2749998, y: 0.12878919, z: 0}
   m_UseBatching: 1
   m_AlwaysUpdate: 1
   m_AutoRebind: 0
@@ -4182,8 +4181,8 @@ MonoBehaviour:
   - {fileID: 4249520162914363031}
   - {fileID: 9080926086437661884}
   m_Bounds:
-    m_Center: {x: 0.28869855, y: -0.18630728, z: 0}
-    m_Extent: {x: 0.34302, y: 0.30775985, z: 0}
+    m_Center: {x: 0.39262295, y: -1.1077434, z: 0}
+    m_Extent: {x: 0.34302, y: 0.3077599, z: 0}
   m_UseBatching: 1
   m_AlwaysUpdate: 1
   m_AutoRebind: 0
@@ -4446,8 +4445,8 @@ MonoBehaviour:
   m_BoneTransforms:
   - {fileID: 4000905687821515544}
   m_Bounds:
-    m_Center: {x: -0.895625, y: -0.32089582, z: 0}
-    m_Extent: {x: 0.10989526, y: 0.11528272, z: 0}
+    m_Center: {x: -0.7917006, y: -1.242332, z: 0}
+    m_Extent: {x: 0.10989526, y: 0.115282714, z: 0}
   m_UseBatching: 1
   m_AlwaysUpdate: 1
   m_AutoRebind: 0
@@ -4774,7 +4773,7 @@ MonoBehaviour:
   - {fileID: 7916558481800965338}
   - {fileID: 924952908218887652}
   m_Bounds:
-    m_Center: {x: -1.5323614, y: -0.5843544, z: 0}
+    m_Center: {x: -1.428437, y: -1.5057905, z: 0}
     m_Extent: {x: 0.3549999, y: 0.189695, z: 0}
   m_UseBatching: 1
   m_AlwaysUpdate: 1

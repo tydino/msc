@@ -464,7 +464,8 @@ MonoBehaviour:
     m_Position: {x: 0, y: 0, z: 0}
     m_Size: {x: 2, y: 2, z: 1}
   prevPOS: {x: 0, y: 0, z: 0}
-  Description: 
+  Description: She is looking forwar to heading back home the the cathedral. She
+    is confused though on how they got here.
   NameOfObject: Virteghoul
   ImageOfObject: {fileID: 21300000, guid: 0755a2d7dcd507842994b942634d499d, type: 3}
 --- !u!95 &4708134602949827332

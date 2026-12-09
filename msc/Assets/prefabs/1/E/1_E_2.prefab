@@ -1919,7 +1919,9 @@ MonoBehaviour:
     m_Position: {x: 0, y: 0, z: 0}
     m_Size: {x: 2, y: 2, z: 1}
   prevPOS: {x: 0, y: 0, z: 0}
-  Description: 
+  Description: Poor guy. Since he was taken from home when he had died with his brother
+    last minute, his organs are now gone, and he is all the remains as he was assimulated
+    with his brother. Now he can do nothing but hit his brother.
   NameOfObject: copercreals
   ImageOfObject: {fileID: 21300000, guid: d85a22b64accaab44bb2273403f47b29, type: 3}
 --- !u!114 &3461426555443749742

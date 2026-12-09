@@ -2435,7 +2435,9 @@ MonoBehaviour:
     m_Position: {x: 0, y: 0, z: 0}
     m_Size: {x: 1, y: 1, z: 1}
   prevPOS: {x: 0, y: 0, z: 0}
-  Description: 
+  Description: His spit is made up of primarily fentanyl. This makes him constantly
+    stuck being loopy due to being constantly under it's influence. With this it
+    is unknown when he was brought to the dreamscape without him dying.
   NameOfObject: Fantanill
   ImageOfObject: {fileID: 21300000, guid: 271971dc45b01e44ebb2c99d59d68ad9, type: 3}
 --- !u!61 &747318750471288428

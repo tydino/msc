@@ -4600,7 +4600,8 @@ MonoBehaviour:
     m_Position: {x: 0, y: 0, z: 0}
     m_Size: {x: 3, y: 3, z: 1}
   prevPOS: {x: 0, y: 0, z: 0}
-  Description: 
+  Description: Beast just ferments in this area, and carreeon just wants out so he
+    can spread his wings without having to worry about trees in the way of his views.
   NameOfObject: Carreeon & Beast
   ImageOfObject: {fileID: 21300000, guid: 131f56d09d7806641a89cd7a194a93be, type: 3}
 --- !u!82 &8146546507028451479

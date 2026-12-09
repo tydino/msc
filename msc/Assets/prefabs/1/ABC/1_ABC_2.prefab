@@ -1173,7 +1173,7 @@ MonoBehaviour:
     m_Position: {x: 0, y: 0, z: 0}
     m_Size: {x: 2, y: 2, z: 1}
   prevPOS: {x: 0, y: 0, z: 0}
-  Description: 
+  Description: He wants to stay for a bit longer here. He likes how dingy it is.
   NameOfObject: Zinethansiac
   ImageOfObject: {fileID: 21300000, guid: c3a29f794265cfb4195ca88202cfb6d2, type: 3}
 --- !u!82 &5326084098224266251

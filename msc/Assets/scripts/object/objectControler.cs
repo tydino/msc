@@ -18,10 +18,6 @@ public class objectControler : MonoBehaviour
     //Opum
     public Hotel_widget HotelWidget;
 
-    //Numster
-
-    //Stan
-
     public enum ObjectTypes
     {
         ElementalCombiner,//Elemental combiner
@@ -29,8 +25,6 @@ public class objectControler : MonoBehaviour
         Opum, //hotel INCOMPLETE
         Market,//shop INCOMPLETE
         Maps,//map INCOMPLETE
-        Numster,//food INCOMPLETE
-        Stan,//news INCOMPLETE
         Decoration//No UI
     }
 

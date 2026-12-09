@@ -1174,7 +1174,8 @@ MonoBehaviour:
     m_Position: {x: 0, y: 0, z: 0}
     m_Size: {x: 2, y: 2, z: 1}
   prevPOS: {x: 0, y: 0, z: 0}
-  Description: 
+  Description: He is just a bit kooky at this part of the journey from hitting his
+    head. It is no use trying to get his part of the story.
   NameOfObject: Zinethansiac
   ImageOfObject: {fileID: 21300000, guid: c3a29f794265cfb4195ca88202cfb6d2, type: 3}
 --- !u!82 &5326084098224266251

@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1963395880ddf84e90f828a268fd7ed, type: 3}
+  m_Name: 1_3_A
+  m_EditorClassIdentifier: Assembly-CSharp::creature
+  creatureName: fantanill
+  creatureInIslandID: 1
+  psd: {fileID: 21300000, guid: 271971dc45b01e44ebb2c99d59d68ad9, type: 3}
+  PrefabObj: {fileID: 5720172106861278052, guid: 3aee16ed42be21946a66f9d5f965340d, type: 3}
+  bedsNeeded: 1
+  worthInCoins: 100
+  coins: 1
+  worthInDiamonds: 0
+  diamonds: 0
+  element:
+  - A
+  egg: {fileID: -1626044664, guid: f53626afc147d694085c3b672a05789d, type: 3}
+  timeInDays: 0
+  timeInHours: 0
+  timeInMinutes: 0
+  timeInSeconds: 30

@@ -57,6 +57,10 @@ public class timer : MonoBehaviour
                         }
                     }
                 }
+                /*if (Remarvv)
+                {
+                    contains = true;
+                }*/
                 if (contains == false)
                 {
                     Timer++;
@@ -68,7 +72,6 @@ public class timer : MonoBehaviour
                 }
             }
         }
-
     }
 }
 
@@ -76,4 +79,5 @@ public class timer : MonoBehaviour
 public class t_creaturesNeeded
 {
     public List<int> creatureIdNeeded;
+    public bool CanHaveRemarvv;
 }

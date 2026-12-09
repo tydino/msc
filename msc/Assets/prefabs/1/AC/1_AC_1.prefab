@@ -3045,7 +3045,8 @@ MonoBehaviour:
     m_Position: {x: 0, y: 0, z: 0}
     m_Size: {x: 3, y: 3, z: 1}
   prevPOS: {x: 0, y: 0, z: 0}
-  Description: 
+  Description: Even something as abstract as her is sane. just don't assume that
+    she is insane for looking insane.
   NameOfObject: Ezpungella
   ImageOfObject: {fileID: 21300000, guid: 936149703fb1e6c4d920e33de87ad782, type: 3}
 --- !u!95 &1690110120556800697
