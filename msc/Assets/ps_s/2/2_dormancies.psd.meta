@@ -167,6 +167,27 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: 2_C_dormantSprite
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 344
+        width: 54
+        height: 45
+      alignment: 9
+      pivot: {x: 0.45318046, y: 0.7509521}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d164288c057aac04c8ec897216b98b21
+      internalID: -1794019036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     physicsShape: []
     bones: []
@@ -181,6 +202,7 @@ TextureImporter:
       2_AB_dormancies: -1077482175
       2_A_dormantSprite: 1863959175
       2_B_dormantSprite: -1254478742
+      2_C_dormantSprite: -1794019036
   spritePackingTag: 
   pSDRemoveMatte: 0
   pSDShowRemoveMatteOption: 1

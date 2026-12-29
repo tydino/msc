@@ -1011,37 +1011,69 @@ MonoBehaviour:
   tempo: 90
   creaturesNeededForEachTime:
   - creatureIdNeeded: 0100000002000000060000002a000000
+    CanHaveRemarvv: 0
   - creatureIdNeeded: 010000000200000006000000090000002a000000
+    CanHaveRemarvv: 0
   - creatureIdNeeded: 01000000040000000600000008000000090000000d0000002a000000
+    CanHaveRemarvv: 0
   - creatureIdNeeded: 01000000040000000600000008000000090000000d0000002a000000
+    CanHaveRemarvv: 0
   - creatureIdNeeded: 02000000090000000e000000
+    CanHaveRemarvv: 0
   - creatureIdNeeded: 020000000e000000
+    CanHaveRemarvv: 0
   - creatureIdNeeded: 01000000080000000d0000000e00000020000000
+    CanHaveRemarvv: 0
   - creatureIdNeeded: 010000000400000008000000090000000d0000000e00000020000000
+    CanHaveRemarvv: 0
   - creatureIdNeeded: 03000000050000000600000008000000090000000a0000000b0000000f00000020000000
+    CanHaveRemarvv: 0
   - creatureIdNeeded: 030000000500000006000000080000000a0000000b0000000f000000
+    CanHaveRemarvv: 0
   - creatureIdNeeded: 03000000050000000a0000000b0000000f0000002a000000
+    CanHaveRemarvv: 0
   - creatureIdNeeded: 03000000050000000a0000000b0000000f0000002a000000
+    CanHaveRemarvv: 0
   - creatureIdNeeded: 2a000000
+    CanHaveRemarvv: 0
   - creatureIdNeeded: 2a000000
+    CanHaveRemarvv: 0
   - creatureIdNeeded: 02000000200000002a000000
+    CanHaveRemarvv: 0
   - creatureIdNeeded: 0200000009000000200000002a000000
+    CanHaveRemarvv: 0
   - creatureIdNeeded: 0300000009000000200000002a000000
+    CanHaveRemarvv: 0
   - creatureIdNeeded: 030000002a000000
+    CanHaveRemarvv: 0
   - creatureIdNeeded: 030000002a000000
+    CanHaveRemarvv: 0
   - creatureIdNeeded: 030000002a000000
+    CanHaveRemarvv: 0
   - creatureIdNeeded: 08000000200000002a000000
+    CanHaveRemarvv: 0
   - creatureIdNeeded: 08000000200000002a000000
+    CanHaveRemarvv: 0
   - creatureIdNeeded: 08000000200000002a000000
+    CanHaveRemarvv: 0
   - creatureIdNeeded: 08000000200000002a000000
+    CanHaveRemarvv: 0
   - creatureIdNeeded: 2a000000
+    CanHaveRemarvv: 0
   - creatureIdNeeded: 2a000000
+    CanHaveRemarvv: 0
   - creatureIdNeeded: 2a000000
+    CanHaveRemarvv: 0
   - creatureIdNeeded: 2a000000
+    CanHaveRemarvv: 0
   - creatureIdNeeded: 0c0000000e0000000f00000020000000
+    CanHaveRemarvv: 0
   - creatureIdNeeded: 0c0000000e0000000f00000020000000
+    CanHaveRemarvv: 0
   - creatureIdNeeded: 0c0000000e0000000f00000020000000
+    CanHaveRemarvv: 0
   - creatureIdNeeded: 0c0000000e0000000f00000020000000
+    CanHaveRemarvv: 0
   limit: 31
   a: {fileID: 1047778907}
 --- !u!95 &1047778907
@@ -11594,4 +11626,5 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 31a412c7ac8edb840a6285fc29b740df, type: 2}
   - {fileID: 11400000, guid: 27d56c2d971a0ba43b8c81f4b4691161, type: 2}
   - {fileID: 11400000, guid: f9e19a917f2174d47bbecb4b1be91a23, type: 2}
+  - {fileID: 11400000, guid: 6605bca6213bf1d48aa2dcdd3885b54b, type: 2}
   creatureInformation: []
