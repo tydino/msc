@@ -18,14 +18,56 @@ public class ObjectButtonStore : MonoBehaviour
         if (ThisObject.worthInCoins <= Currency.coins && ThisObject.coins == true)
         {
             Currency.coins = Currency.coins - ThisObject.worthInCoins;
-            GridBuildingSystem.current.InitializeWithBuilding(objectHandler.current.objectObjects[ObjectIDOnPlace].PrefabObj);
+            if (!objectHandler.current.objectObjects.Object[ObjectIDOnPlace].hasSpecificObjectPerPlace)
+            {
+                GridBuildingSystem.current.InitializeWithBuilding(objectHandler.current.objectObjects.Object[ObjectIDOnPlace].mainOrDefaultObjectData.PrefabObj);
+            }
+            else
+            {
+                string currentPlace = SaveData.current.islandString;
+                bool foundOne = false;
+                foreach (universalObjects_script.objectPerPlace opp in objectHandler.current.objectObjects.Object[ObjectIDOnPlace].ObjectPerPlace)
+                {
+                    if (opp.PlaceID == currentPlace)
+                    {
+                        foundOne = true;
+                        GridBuildingSystem.current.InitializeWithBuilding(opp.PlaceData.PrefabObj);
+                    }
+                }
+
+                if (!foundOne)
+                {
+                    GridBuildingSystem.current.InitializeWithBuilding(objectHandler.current.objectObjects.Object[ObjectIDOnPlace].mainOrDefaultObjectData.PrefabObj);
+                }
+            }
             GridBuildingSystem.current.temp.setClickedToThisObject();
             SaveData.current.save();
         }
         else if (ThisObject.worthInDiamonds <= Currency.diamonds && ThisObject.diamonds == true)
         {
             Currency.diamonds = Currency.diamonds - ThisObject.worthInDiamonds;
-            GridBuildingSystem.current.InitializeWithBuilding(objectHandler.current.objectObjects[ObjectIDOnPlace].PrefabObj);
+            if (!objectHandler.current.objectObjects.Object[ObjectIDOnPlace].hasSpecificObjectPerPlace)
+            {
+                GridBuildingSystem.current.InitializeWithBuilding(objectHandler.current.objectObjects.Object[ObjectIDOnPlace].mainOrDefaultObjectData.PrefabObj);
+            }
+            else
+            {
+                string currentPlace = SaveData.current.islandString;
+                bool foundOne = false;
+                foreach (universalObjects_script.objectPerPlace opp in objectHandler.current.objectObjects.Object[ObjectIDOnPlace].ObjectPerPlace)
+                {
+                    if (opp.PlaceID == currentPlace)
+                    {
+                        foundOne = true;
+                        GridBuildingSystem.current.InitializeWithBuilding(opp.PlaceData.PrefabObj);
+                    }
+                }
+
+                if (!foundOne)
+                {
+                    GridBuildingSystem.current.InitializeWithBuilding(objectHandler.current.objectObjects.Object[ObjectIDOnPlace].mainOrDefaultObjectData.PrefabObj);
+                }
+            }
             GridBuildingSystem.current.temp.setClickedToThisObject();
             SaveData.current.save();
         }

@@ -200,7 +200,7 @@ public class interactionHandler : MonoBehaviour
         }
         if (!Clicked.GetComponent<Building>().creature)
         {
-            Currency.coins += (objectHandler.current.objectObjects[Clicked.GetComponent<Building>().ID].worthInCoins / 4);//if error pointing here check the creature controller is attatched to the creature data
+            Currency.coins += (objectHandler.current.objectObjects.Object[Clicked.GetComponent<Building>().ID].mainOrDefaultObjectData.worthInCoins / 4);//if error pointing here check the creature controller is attatched to the object data
         }
         GridBuildingSystem.current.destroy();
         placement.SetActive(false);

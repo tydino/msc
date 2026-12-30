@@ -31,17 +31,16 @@ public class shopInside : MonoBehaviour
                 }
             }
 
-            foreach (objectData od in objectHandler.current.objectObjects)
+            for(int i = 0;i< objectHandler.current.objectObjects.Object.Count;i++)
             {
-                if (od.canBeBought)
+                if (objectHandler.current.objectObjects.Object[i].mainOrDefaultObjectData.canBeBought)
                 {
                     GameObject temp = Instantiate(interactionHandler.current.ObjectStoreFront);
                     temp.transform.SetParent(interactionHandler.current.ShopObjectObj.transform, false);
-                    temp.GetComponent<ObjectButtonStore>().SetupButton(od);
+                    temp.GetComponent<ObjectButtonStore>().SetupButton(objectHandler.current.objectObjects.Object[i].mainOrDefaultObjectData);
                     shopInside.current.ObjectIcons.Add(temp);
                 }
             }
-
 
             slider.maxValue = Icons.Count - 1;
             objectSlider.maxValue = ObjectIcons.Count - 1;

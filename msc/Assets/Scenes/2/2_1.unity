@@ -323,14 +323,6 @@ PrefabInstance:
       value: 300000
       objectReference: {fileID: 0}
     - target: {fileID: 813697050411716797, guid: a398c56e4c8e69c44a1dbd49b1d96c65, type: 3}
-      propertyPath: objectObjects.Array.size
-      value: 6
-      objectReference: {fileID: 0}
-    - target: {fileID: 813697050411716797, guid: a398c56e4c8e69c44a1dbd49b1d96c65, type: 3}
-      propertyPath: objectObjects.Array.data[5]
-      value: 
-      objectReference: {fileID: 11400000, guid: c599ba7e1fa01364482c07dec9a9c6a9, type: 2}
-    - target: {fileID: 813697050411716797, guid: a398c56e4c8e69c44a1dbd49b1d96c65, type: 3}
       propertyPath: objectStart.Array.data[0].XPos
       value: -12
       objectReference: {fileID: 0}

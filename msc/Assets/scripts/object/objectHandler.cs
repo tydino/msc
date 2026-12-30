@@ -6,7 +6,7 @@ public class objectHandler : MonoBehaviour
 {
     public static objectHandler current;
     [Header("add 1 to list index for available objects")]
-    public List<objectData> objectObjects;
+    public universalObjects_script objectObjects;
     [Header("Every starting object must be set here")]
     public List<sd_ObjectHandler> objectStart;
     [Header("this is what keeps track of every object")]

@@ -80,7 +80,29 @@ public class SD_Island : MonoBehaviour
             {
                 Vector3 pos = new Vector3(sdoh.XPos, sdoh.YPos, 1);
                 Vector3 scale = new Vector3(sdoh.XScl, 1, 1);
-                GameObject od = objectHandler.current.objectObjects[sdoh.ObjectID].PrefabObj;
+                GameObject od = new GameObject();
+                if (!objectHandler.current.objectObjects.Object[sdoh.ObjectID].hasSpecificObjectPerPlace)
+                {
+                    od = objectHandler.current.objectObjects.Object[sdoh.ObjectID].mainOrDefaultObjectData.PrefabObj;
+                }
+                else
+                {
+                    string currentPlace = SaveData.current.islandString;
+                    bool foundOne = false;
+                    foreach (universalObjects_script.objectPerPlace opp in objectHandler.current.objectObjects.Object[sdoh.ObjectID].ObjectPerPlace)
+                    {
+                        if (opp.PlaceID == currentPlace)
+                        {
+                            od = opp.PlaceData.PrefabObj;
+                            foundOne = true;
+                        }
+                    }
+
+                    if (!foundOne)
+                    {
+                        od = objectHandler.current.objectObjects.Object[sdoh.ObjectID].mainOrDefaultObjectData.PrefabObj;
+                    }
+                }
                 GameObject clone = Instantiate(od);
                 clone.transform.position = pos;
                 clone.transform.localScale = scale;
@@ -97,7 +119,29 @@ public class SD_Island : MonoBehaviour
             {
                 Vector3 pos = new Vector3(sdoh.XPos, sdoh.YPos, 1);
                 Vector3 scale = new Vector3(sdoh.XScl, 1, 1);
-                GameObject od = objectHandler.current.objectObjects[sdoh.ObjectID].PrefabObj;
+                GameObject od = new GameObject();
+                if (!objectHandler.current.objectObjects.Object[sdoh.ObjectID].hasSpecificObjectPerPlace)
+                {
+                    od = objectHandler.current.objectObjects.Object[sdoh.ObjectID].mainOrDefaultObjectData.PrefabObj;
+                }
+                else
+                {
+                    string currentPlace = SaveData.current.islandString;
+                    bool foundOne = false;
+                    foreach (universalObjects_script.objectPerPlace opp in objectHandler.current.objectObjects.Object[sdoh.ObjectID].ObjectPerPlace)
+                    {
+                        if (opp.PlaceID == currentPlace)
+                        {
+                            od = opp.PlaceData.PrefabObj;
+                            foundOne = true;
+                        }
+                    }
+
+                    if (!foundOne)
+                    {
+                        od = objectHandler.current.objectObjects.Object[sdoh.ObjectID].mainOrDefaultObjectData.PrefabObj;
+                    }
+                }
                 GameObject clone = Instantiate(od);
                 clone.transform.position = pos;
                 clone.transform.localScale = scale;
