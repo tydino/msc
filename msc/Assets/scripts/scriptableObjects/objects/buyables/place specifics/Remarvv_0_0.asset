@@ -16,7 +16,7 @@ MonoBehaviour:
   objectName: Remarvv
   objectID: 5
   PrefabObj: {fileID: 7456284974333840535, guid: 7b7e5ab5d07baa2499d6ffb9f4bdfede, type: 3}
-  objectImage: {fileID: 21300000, guid: 5e66053655e0e5a43ba30999aed0b0dc, type: 3}
+  psd: {fileID: 21300000, guid: 5e66053655e0e5a43ba30999aed0b0dc, type: 3}
   worthInCoins: 10000
   coins: 1
   worthInDiamonds: 0
