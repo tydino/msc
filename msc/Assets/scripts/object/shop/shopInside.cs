@@ -7,7 +7,9 @@ public class shopInside : MonoBehaviour
 {
     public static shopInside current;
     public List<GameObject> Icons;
+    public List<GameObject> ObjectIcons;
     public Slider slider;
+    public Slider objectSlider;
 
     private void Awake()
     {
@@ -16,19 +18,63 @@ public class shopInside : MonoBehaviour
 
     public void Open()
     {
-        slider.maxValue = Icons.Count - 1;
+        if (Icons.Count <= 0)
+        {
+            foreach (creatureData cd in creatureHandler.current.creatureObjects)
+            {
+                if (cd.creatureInIslandID != -1)//-1 is used by the null creature!
+                {
+                    GameObject temp = Instantiate(interactionHandler.current.StoreFront);
+                    temp.transform.SetParent(interactionHandler.current.ShopObj.transform, false);
+                    temp.GetComponent<CreatureButtonStore>().SetupButton(cd);
+                    shopInside.current.Icons.Add(temp);
+                }
+            }
+
+            foreach (objectData od in objectHandler.current.objectObjects)
+            {
+                if (od.canBeBought)
+                {
+                    GameObject temp = Instantiate(interactionHandler.current.ObjectStoreFront);
+                    temp.transform.SetParent(interactionHandler.current.ShopObjectObj.transform, false);
+                    temp.GetComponent<ObjectButtonStore>().SetupButton(od);
+                    shopInside.current.ObjectIcons.Add(temp);
+                }
+            }
+
+
+            slider.maxValue = Icons.Count - 1;
+            objectSlider.maxValue = ObjectIcons.Count - 1;
+        }
     }
     void Update()
     {
-        for (int i = 0; i < Icons.Count; i++)
+        if (interactionHandler.current.shopUI_creatures.activeSelf)
         {
-            if (slider.value == i)
+            for (int i = 0; i < Icons.Count; i++)
             {
-                Icons[i].SetActive(true);
+                if (slider.value == i)
+                {
+                    Icons[i].SetActive(true);
+                }
+                else
+                {
+                    Icons[i].SetActive(false);
+                }
             }
-            else
+        }
+        if (interactionHandler.current.shopUI_objects.activeSelf)
+        {
+            for (int i = 0; i < ObjectIcons.Count; i++)
             {
-                Icons[i].SetActive(false);
+                if (objectSlider.value == i)
+                {
+                    ObjectIcons[i].SetActive(true);
+                }
+                else
+                {
+                    ObjectIcons[i].SetActive(false);
+                }
             }
         }
     }

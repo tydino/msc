@@ -23,6 +23,7 @@ public class interactionHandler : MonoBehaviour
     public GameObject CollectPrefab;
     int checkCurrencyCount = 0;
     public GameObject StoreFront;
+    public GameObject ObjectStoreFront;
     [Header("elemental combiner")]
     public GameObject ECInterface;
     public ECUIObjects ElementaclCombinerInterface;
@@ -57,7 +58,11 @@ public class interactionHandler : MonoBehaviour
 
     [Header("shop")]
     public GameObject shopUI;
+    public GameObject shopUI_Main;
+    public GameObject shopUI_creatures;
+    public GameObject shopUI_objects;
     public GameObject ShopObj;
+    public GameObject ShopObjectObj;
     [Header("maps")]
     public GameObject mapUI;
     [Header("info")]
@@ -189,7 +194,14 @@ public class interactionHandler : MonoBehaviour
     }
     public void p_cancel()
     {
-        Currency.coins = Currency.coins + (Clicked.GetComponent<creatureControler>().thisCreature.worthInCoins/4);//if error pointing here check the creature controller is attatched to the creature data
+        if (Clicked.GetComponent<Building>().creature)
+        {
+            Currency.coins += (Clicked.GetComponent<creatureControler>().thisCreature.worthInCoins / 4);//if error pointing here check the creature controller is attatched to the creature data
+        }
+        if (!Clicked.GetComponent<Building>().creature)
+        {
+            Currency.coins += (objectHandler.current.objectObjects[Clicked.GetComponent<Building>().ID].worthInCoins / 4);//if error pointing here check the creature controller is attatched to the creature data
+        }
         GridBuildingSystem.current.destroy();
         placement.SetActive(false);
         Cancel();
@@ -381,25 +393,13 @@ public class interactionHandler : MonoBehaviour
         objectControler OC = Clicked.GetComponent<objectControler>();
         #region shop
         if (OC.ThisObjectType == objectControler.ObjectTypes.Market)
-        {
+        { 
             shopUI.SetActive(true);
+            shopUI_Main.SetActive(true);
+            shopUI_creatures.SetActive(false);
+            shopUI_objects.SetActive(false);
 
-            foreach (shopInside obj in ShopObj.GetComponentsInChildren<shopInside>())
-            {
-                Destroy(obj.gameObject);
-            }
-
-            foreach (creatureData cd in creatureHandler.current.creatureObjects)
-            {
-                if (cd.creatureInIslandID != -1)//-1 is used by the null creature!
-                {
-                    GameObject temp = Instantiate(StoreFront);
-                    temp.transform.SetParent(ShopObj.transform, false);
-                    temp.GetComponent<CreatureButtonStore>().SetupButton(cd);
-                    shopInside.current.Icons.Add(temp);
-                    shopInside.current.Open();
-                }
-            }
+            shopInside.current.Open();
         }
         #endregion
         #region map

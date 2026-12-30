@@ -36,6 +36,7 @@ public class CreatureButtonStore : MonoBehaviour
                 MI_Universal.current.StartTimer(creatureIDOnPlace - 1);
             }
         }
+        interactionHandler.current.shopUI.SetActive(false);
     }
 
     public void SetupButton(creatureData CreatureData)

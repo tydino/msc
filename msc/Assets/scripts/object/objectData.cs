@@ -11,7 +11,7 @@ public class objectData : ScriptableObject
     public int objectID;
     public GameObject PrefabObj;
     [Header("store based")]
-    public Sprite objectImage;
+    public Sprite psd;
     public int worthInCoins;
     public bool coins;
     public int worthInDiamonds;
