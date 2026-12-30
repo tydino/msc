@@ -57,10 +57,10 @@ public class timer : MonoBehaviour
                         }
                     }
                 }
-                /*if (Remarvv)
+                if (Remarvv())
                 {
                     contains = true;
-                }*/
+                }
                 if (contains == false)
                 {
                     Timer++;
@@ -72,6 +72,18 @@ public class timer : MonoBehaviour
                 }
             }
         }
+    }
+
+    public bool Remarvv()
+    {
+        foreach(sd_ObjectHandler sdoh in objectHandler.current.objectInformation)
+        {
+            if(sdoh.ObjectID == 5)
+            {
+                return true;
+            }
+        }
+        return false;
     }
 }
 

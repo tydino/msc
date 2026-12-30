@@ -323,6 +323,14 @@ PrefabInstance:
       value: 300000
       objectReference: {fileID: 0}
     - target: {fileID: 813697050411716797, guid: a398c56e4c8e69c44a1dbd49b1d96c65, type: 3}
+      propertyPath: objectObjects.Array.size
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 813697050411716797, guid: a398c56e4c8e69c44a1dbd49b1d96c65, type: 3}
+      propertyPath: objectObjects.Array.data[5]
+      value: 
+      objectReference: {fileID: 11400000, guid: c599ba7e1fa01364482c07dec9a9c6a9, type: 2}
+    - target: {fileID: 813697050411716797, guid: a398c56e4c8e69c44a1dbd49b1d96c65, type: 3}
       propertyPath: objectStart.Array.data[0].XPos
       value: -12
       objectReference: {fileID: 0}
@@ -1019,21 +1027,21 @@ MonoBehaviour:
   - creatureIdNeeded: 01000000040000000600000008000000090000000d0000002a000000
     CanHaveRemarvv: 0
   - creatureIdNeeded: 02000000090000000e000000
-    CanHaveRemarvv: 0
+    CanHaveRemarvv: 1
   - creatureIdNeeded: 020000000e000000
-    CanHaveRemarvv: 0
+    CanHaveRemarvv: 1
   - creatureIdNeeded: 01000000080000000d0000000e00000020000000
-    CanHaveRemarvv: 0
+    CanHaveRemarvv: 1
   - creatureIdNeeded: 010000000400000008000000090000000d0000000e00000020000000
-    CanHaveRemarvv: 0
+    CanHaveRemarvv: 1
   - creatureIdNeeded: 03000000050000000600000008000000090000000a0000000b0000000f00000020000000
-    CanHaveRemarvv: 0
+    CanHaveRemarvv: 1
   - creatureIdNeeded: 030000000500000006000000080000000a0000000b0000000f000000
-    CanHaveRemarvv: 0
+    CanHaveRemarvv: 1
   - creatureIdNeeded: 03000000050000000a0000000b0000000f0000002a000000
-    CanHaveRemarvv: 0
+    CanHaveRemarvv: 1
   - creatureIdNeeded: 03000000050000000a0000000b0000000f0000002a000000
-    CanHaveRemarvv: 0
+    CanHaveRemarvv: 1
   - creatureIdNeeded: 2a000000
     CanHaveRemarvv: 0
   - creatureIdNeeded: 2a000000
@@ -1067,13 +1075,13 @@ MonoBehaviour:
   - creatureIdNeeded: 2a000000
     CanHaveRemarvv: 0
   - creatureIdNeeded: 0c0000000e0000000f00000020000000
-    CanHaveRemarvv: 0
+    CanHaveRemarvv: 1
   - creatureIdNeeded: 0c0000000e0000000f00000020000000
-    CanHaveRemarvv: 0
+    CanHaveRemarvv: 1
   - creatureIdNeeded: 0c0000000e0000000f00000020000000
-    CanHaveRemarvv: 0
+    CanHaveRemarvv: 1
   - creatureIdNeeded: 0c0000000e0000000f00000020000000
-    CanHaveRemarvv: 0
+    CanHaveRemarvv: 1
   limit: 31
   a: {fileID: 1047778907}
 --- !u!95 &1047778907
@@ -1805,16 +1813,6 @@ Tilemap:
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
   - first: {x: 9, y: -18, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 0
-      m_TileSpriteIndex: 0
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: -23, y: -17, z: 0}
     second:
       serializedVersion: 2
       m_TileIndex: 0
@@ -4125,16 +4123,6 @@ Tilemap:
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
   - first: {x: 10, y: -9, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 0
-      m_TileSpriteIndex: 0
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: -17, y: -8, z: 0}
     second:
       serializedVersion: 2
       m_TileIndex: 0
@@ -11396,13 +11384,13 @@ Tilemap:
       m_AllTileFlags: 1073741825
   m_AnimatedTiles: {}
   m_TileAssetArray:
-  - m_RefCount: 1027
+  - m_RefCount: 1025
     m_Data: {fileID: 11400000, guid: 87613a564743a234d97ef9816623375f, type: 2}
   m_TileSpriteArray:
-  - m_RefCount: 1027
+  - m_RefCount: 1025
     m_Data: {fileID: 3625043607559282579, guid: 2a8f938c0ef8a5642903c21da79d5b2c, type: 3}
   m_TileMatrixArray:
-  - m_RefCount: 1027
+  - m_RefCount: 1025
     m_Data:
       e00: 1
       e01: 0
@@ -11421,7 +11409,7 @@ Tilemap:
       e32: 0
       e33: 1
   m_TileColorArray:
-  - m_RefCount: 1027
+  - m_RefCount: 1025
     m_Data: {r: 1, g: 1, b: 1, a: 0.5019608}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
