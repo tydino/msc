@@ -1,0 +1,1 @@
+Every buyable of a object will share a ID, each ID must be where it is in the big list of objects!

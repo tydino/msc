@@ -5,7 +5,7 @@ using UnityEngine;
 public class universalObjects_script : ScriptableObject
 {
     public List<objects> Object;
-
+    public string NEVER = "DELETE THIS SCRIPTABLE OBJECT!";
 
     [System.Serializable]
     public struct objects
