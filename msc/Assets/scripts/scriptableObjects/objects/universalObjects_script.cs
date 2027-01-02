@@ -17,7 +17,7 @@ public class universalObjects_script : ScriptableObject
     [System.Serializable]
     public struct objectPerPlace
     {
-        public objectData PlaceData;
         public string PlaceID;
+        public objectData PlaceData;
     }
 }
