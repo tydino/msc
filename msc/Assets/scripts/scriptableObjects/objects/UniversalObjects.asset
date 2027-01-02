@@ -30,6 +30,9 @@ MonoBehaviour:
     hasSpecificObjectPerPlace: 0
   - mainOrDefaultObjectData: {fileID: 11400000, guid: 4c588dbf81fb4b5449e0d8fffd5fac51, type: 2}
     ObjectPerPlace:
-    - PlaceData: {fileID: 11400000, guid: c599ba7e1fa01364482c07dec9a9c6a9, type: 2}
-      PlaceID: 2_1
+    - PlaceID: 1_3
+      PlaceData: {fileID: 11400000, guid: 2c3143c975941ab429a9f5eb8472ead0, type: 2}
+    - PlaceID: 2_1
+      PlaceData: {fileID: 11400000, guid: c599ba7e1fa01364482c07dec9a9c6a9, type: 2}
     hasSpecificObjectPerPlace: 1
+  NEVER: DELETE THIS SCRIPTABLE OBJECT!
