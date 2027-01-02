@@ -30,6 +30,8 @@ MonoBehaviour:
     hasSpecificObjectPerPlace: 0
   - mainOrDefaultObjectData: {fileID: 11400000, guid: 4c588dbf81fb4b5449e0d8fffd5fac51, type: 2}
     ObjectPerPlace:
+    - PlaceID: 1_2
+      PlaceData: {fileID: 11400000, guid: 730407e07aef4d540af8b3d4c1b8924d, type: 2}
     - PlaceID: 1_3
       PlaceData: {fileID: 11400000, guid: 2c3143c975941ab429a9f5eb8472ead0, type: 2}
     - PlaceID: 2_1
