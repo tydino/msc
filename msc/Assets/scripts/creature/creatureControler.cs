@@ -20,10 +20,11 @@ public class creatureControler : MonoBehaviour
 
     public void Update() {
         TimeInGame = timer.Timer;
-        animator.SetFloat("s", timer.Tempo / samples);
 
         if (animator != null)
         {
+            animator.SetFloat("s", timer.Tempo / samples);
+
             for (int i = 0; i < playWhere.Length; i++)
             {
                 if (i == TimeInGame)
